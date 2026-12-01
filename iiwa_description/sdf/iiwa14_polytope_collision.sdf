@@ -341,7 +341,7 @@ Later edited by hand to rename the base link and remove damping from the joints.
           <lower>-2.09439510239</lower>
           <upper>2.09439510239</upper>
           <effort>40</effort>
-          <velocity>2.356194490192345"</velocity>
+          <velocity>2.356194490192345</velocity>
           <drake:acceleration>15.72</drake:acceleration>
         </limit>
         <dynamics>
@@ -405,7 +405,7 @@ Later edited by hand to rename the base link and remove damping from the joints.
           <lower>-3.05432619099</lower>
           <upper>3.05432619099</upper>
           <effort>40</effort>
-          <velocity>2.356194490192345"</velocity>
+          <velocity>2.356194490192345</velocity>
           <drake:acceleration>15.72</drake:acceleration>
         </limit>
         <dynamics>
