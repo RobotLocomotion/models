@@ -89,11 +89,9 @@
         <geometry>
           <!-- Ellipsoid dimensions along its principal axes set to match CAD
           drawings. -->
-          <drake:ellipsoid>
-            <a>0.04165</a>
-            <b>0.04165</b>
-            <c>0.0625</c>
-          </drake:ellipsoid>
+          <ellipsoid>
+            <radii>0.04165 0.04165 0.0625</radii>
+          </ellipsoid>
         </geometry>
         <drake:proximity_properties>
           <drake:mesh_resolution_hint>0.04</drake:mesh_resolution_hint>
@@ -163,11 +161,9 @@
         <geometry>
           <!-- Ellipsoid dimensions along its principal axes set to match CAD
           drawings. -->
-          <drake:ellipsoid>
-            <a>0.04165</a>
-            <b>0.04165</b>
-            <c>0.0625</c>
-          </drake:ellipsoid>
+          <ellipsoid>
+            <radii>0.04165 0.04165 0.0625</radii>
+          </ellipsoid>
         </geometry>
         <drake:proximity_properties>
           <drake:mesh_resolution_hint>0.04</drake:mesh_resolution_hint>
